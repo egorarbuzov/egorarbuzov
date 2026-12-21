@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="minimal monochrome divider">
+  <defs>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="lineClip">
+      <rect x="8" y="0" width="884" height="24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-200px); }
+      100% { transform: translateX(940px); }
+    }
+
+    @keyframes diamondPulse {
+      0%, 40%, 60%, 100% { stroke: #404040; }
+      50% { stroke: #FFFFFF; }
+    }
+
+    .beam {
+      animation: glide 4.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+
+    .center-mark {
+      animation: diamondPulse 4.4s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Base Hairline -->
+  <line x1="8" y1="12" x2="892" y2="12" stroke="#222222" stroke-width="1"/>
+
+  <!-- Sliding White Light Pulse -->
+  <g clip-path="url(#lineClip)">
+    <rect class="beam" x="0" y="11.25" width="180" height="1.5" fill="url(#pulseBeam)"/>
+  </g>
+
+  <!-- Minimalist Center Diamond -->
+  <polygon class="center-mark" points="450,7.5 454.5,12 450,16.5 445.5,12" fill="#080808" stroke="#404040" stroke-width="1"/>
+</svg>

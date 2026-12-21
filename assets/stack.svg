@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-label="monochrome tech stack: C++, C#, Java, JavaScript, Web">
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    @keyframes tileGlow {
+      0%, 100% { stroke: #222222; }
+      14% { stroke: #E8E8E8; }
+      28% { stroke: #222222; }
+    }
+
+    @keyframes accentSweep {
+      0%, 100% { opacity: 0.14; }
+      14% { opacity: 1; }
+      28% { opacity: 0.14; }
+    }
+
+    .tile {
+      fill: #0D0D0D;
+      stroke: #222222;
+      stroke-width: 1.15;
+    }
+
+    .accent {
+      fill: #FFFFFF;
+      opacity: 0.14;
+    }
+
+    .t1 { animation: tileGlow 7.5s ease-in-out infinite 0.0s; }
+    .t2 { animation: tileGlow 7.5s ease-in-out infinite 1.5s; }
+    .t3 { animation: tileGlow 7.5s ease-in-out infinite 3.0s; }
+    .t4 { animation: tileGlow 7.5s ease-in-out infinite 4.5s; }
+    .t5 { animation: tileGlow 7.5s ease-in-out infinite 6.0s; }
+
+    .a1 { animation: accentSweep 7.5s ease-in-out infinite 0.0s; }
+    .a2 { animation: accentSweep 7.5s ease-in-out infinite 1.5s; }
+    .a3 { animation: accentSweep 7.5s ease-in-out infinite 3.0s; }
+    .a4 { animation: accentSweep 7.5s ease-in-out infinite 4.5s; }
+    .a5 { animation: accentSweep 7.5s ease-in-out infinite 6.0s; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="899" height="147" rx="14" fill="#080808" stroke="#222222" stroke-width="1"/>
+
+  <!-- Micro Header -->
+  <text x="28" y="27" class="mono" font-size="9.5" fill="#5A5A5A" letter-spacing="2.2">STACK // CORE TOOLKIT</text>
+  <text x="872" y="27" class="mono" font-size="9.5" fill="#464646" letter-spacing="2" text-anchor="end">05 MODULES</text>
+
+  <!-- Tile 01: C++ -->
+  <g>
+    <rect class="tile t1" x="28" y="46" width="156" height="78" rx="9"/>
+    <text x="42" y="65" class="mono" font-size="9" fill="#525252" letter-spacing="1.4">01</text>
+    <circle class="accent a1" cx="168" cy="61.5" r="2.4"/>
+    <text x="42" y="92" class="sans" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">C++</text>
+    <text x="42" y="109" class="mono" font-size="9.5" fill="#6E6E6E">systems &amp; speed</text>
+    <rect class="accent a1" x="42" y="117" width="128" height="1.5" rx="0.75"/>
+  </g>
+
+  <!-- Tile 02: C# -->
+  <g>
+    <rect class="tile t2" x="200" y="46" width="156" height="78" rx="9"/>
+    <text x="214" y="65" class="mono" font-size="9" fill="#525252" letter-spacing="1.4">02</text>
+    <circle class="accent a2" cx="340" cy="61.5" r="2.4"/>
+    <text x="214" y="92" class="sans" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">C#</text>
+    <text x="214" y="109" class="mono" font-size="9.5" fill="#6E6E6E">.net &amp; apps</text>
+    <rect class="accent a2" x="214" y="117" width="128" height="1.5" rx="0.75"/>
+  </g>
+
+  <!-- Tile 03: Java -->
+  <g>
+    <rect class="tile t3" x="372" y="46" width="156" height="78" rx="9"/>
+    <text x="386" y="65" class="mono" font-size="9" fill="#525252" letter-spacing="1.4">03</text>
+    <circle class="accent a3" cx="512" cy="61.5" r="2.4"/>
+    <text x="386" y="92" class="sans" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">Java</text>
+    <text x="386" y="109" class="mono" font-size="9.5" fill="#6E6E6E">oop &amp; backend</text>
+    <rect class="accent a3" x="386" y="117" width="128" height="1.5" rx="0.75"/>
+  </g>
+
+  <!-- Tile 04: JavaScript -->
+  <g>
+    <rect class="tile t4" x="544" y="46" width="156" height="78" rx="9"/>
+    <text x="558" y="65" class="mono" font-size="9" fill="#525252" letter-spacing="1.4">04</text>
+    <circle class="accent a4" cx="684" cy="61.5" r="2.4"/>
+    <text x="558" y="92" class="sans" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">JavaScript</text>
+    <text x="558" y="109" class="mono" font-size="9.5" fill="#6E6E6E">logic &amp; runtime</text>
+    <rect class="accent a4" x="558" y="117" width="128" height="1.5" rx="0.75"/>
+  </g>
+
+  <!-- Tile 05: Web -->
+  <g>
+    <rect class="tile t5" x="716" y="46" width="156" height="78" rx="9"/>
+    <text x="730" y="65" class="mono" font-size="9" fill="#525252" letter-spacing="1.4">05</text>
+    <circle class="accent a5" cx="856" cy="61.5" r="2.4"/>
+    <text x="730" y="92" class="sans" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">Web</text>
+    <text x="730" y="109" class="mono" font-size="9.5" fill="#6E6E6E">html · css · ui</text>
+    <rect class="accent a5" x="730" y="117" width="128" height="1.5" rx="0.75"/>
+  </g>
+</svg>

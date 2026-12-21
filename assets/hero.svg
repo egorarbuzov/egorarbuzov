@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="kicheve — egorarbuzov monochrome profile banner">
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1C1C1C"/>
+    </pattern>
+
+    <radialGradient id="ambientGlow" cx="78%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wavePulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="899" height="259" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.65; }
+      75%, 100% { transform: scale(3); opacity: 0; }
+    }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    @keyframes coreBreath {
+      0%, 100% { opacity: 0.45; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+
+    @keyframes traceWave {
+      0% { stroke-dashoffset: 1020; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes scanBar {
+      0% { transform: translateX(-260px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(940px); opacity: 0; }
+    }
+
+    .cursor {
+      animation: blink 1.15s steps(1, end) infinite;
+    }
+
+    .live-ring {
+      transform-origin: 48px 34px;
+      animation: pulseRing 2.6s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+    }
+
+    .ring-outer {
+      transform-origin: 730px 118px;
+      animation: spinCW 38s linear infinite;
+    }
+
+    .ring-mid {
+      transform-origin: 730px 118px;
+      animation: spinCCW 22s linear infinite;
+    }
+
+    .ring-inner {
+      transform-origin: 730px 118px;
+      animation: spinCW 14s linear infinite;
+    }
+
+    .orbit-dot {
+      transform-origin: 730px 118px;
+      animation: spinCW 8.5s linear infinite;
+    }
+
+    .gyro-core {
+      transform-origin: 730px 118px;
+      animation: coreBreath 3.2s ease-in-out infinite;
+    }
+
+    .wave-active {
+      stroke-dasharray: 160 860;
+      animation: traceWave 4.6s cubic-bezier(0.42, 0, 0.58, 1) infinite;
+    }
+
+    .top-sheen {
+      animation: scanBar 6.5s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Base Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0.5" y="0.5" width="899" height="259" rx="14" fill="#080808"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#ambientGlow)"/>
+
+    <!-- Subtle Animated Top Border Sheen -->
+    <rect class="top-sheen" x="0" y="0.5" width="240" height="1.5" fill="url(#topSheen)"/>
+  </g>
+
+  <!-- Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="899" height="259" rx="14" fill="none" stroke="#222222" stroke-width="1"/>
+
+  <!-- Minimal Corner Crosshairs -->
+  <g stroke="#2F2F2F" stroke-width="1">
+    <line x1="18" y1="22" x2="26" y2="22"/><line x1="22" y1="18" x2="22" y2="26"/>
+    <line x1="874" y1="22" x2="882" y2="22"/><line x1="878" y1="18" x2="878" y2="26"/>
+    <line x1="18" y1="238" x2="26" y2="238"/><line x1="22" y1="234" x2="22" y2="242"/>
+    <line x1="874" y1="238" x2="882" y2="238"/><line x1="878" y1="234" x2="878" y2="242"/>
+  </g>
+
+  <!-- Vertical Section Hairline -->
+  <line x1="566" y1="42" x2="566" y2="198" stroke="#181818" stroke-width="1"/>
+
+  <!-- Top Telemetry Header -->
+  <g>
+    <circle class="live-ring" cx="48" cy="34" r="3.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <circle cx="48" cy="34" r="3" fill="#FFFFFF"/>
+    <text x="62" y="38" class="mono" font-size="10" fill="#7A7A7A" letter-spacing="2.4">ONLINE // EGORARBUZOV</text>
+    <text x="854" y="38" class="mono" font-size="10" fill="#525252" letter-spacing="2" text-anchor="end">UTC+03:00 · BUILD 2026</text>
+  </g>
+
+  <!-- Left Editorial Typography -->
+  <g>
+    <text x="44" y="128" class="sans" font-size="64" font-weight="700" fill="#FFFFFF" letter-spacing="-2.5">kicheve<tspan class="cursor" font-weight="300" fill="#A8A8A8">_</tspan></text>
+    <text x="47" y="160" class="mono" font-size="11.5" fill="#9E9E9E" letter-spacing="2.2">C++  ·  C#  ·  JAVA  ·  JAVASCRIPT  ·  WEB</text>
+    <text x="47" y="186" class="mono" font-size="11" fill="#4E4E4E" letter-spacing="0.6">&gt; think(); build(); refine();</text>
+  </g>
+
+  <!-- Right Minimalist Kinetic Gyro / Telemetry Dial -->
+  <g>
+    <!-- Static Axis Hairlines -->
+    <line x1="636" y1="118" x2="824" y2="118" stroke="#171717" stroke-width="1"/>
+    <line x1="730" y1="34" x2="730" y2="202" stroke="#171717" stroke-width="1"/>
+
+    <!-- Outer Tick Ring -->
+    <circle class="ring-outer" cx="730" cy="118" r="68" fill="none" stroke="#303030" stroke-width="1.2" stroke-dasharray="2 7.5"/>
+
+    <!-- Middle Segmented White Arc -->
+    <circle class="ring-mid" cx="730" cy="118" r="50" fill="none" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1.25" stroke-dasharray="56 44 16 44" stroke-linecap="round"/>
+
+    <!-- Inner Precision Ring -->
+    <circle class="ring-inner" cx="730" cy="118" r="31" fill="none" stroke="#4A4A4A" stroke-width="1" stroke-dasharray="9 6"/>
+
+    <!-- Subtle Reference Circle -->
+    <circle cx="730" cy="118" r="14" fill="none" stroke="#262626" stroke-width="1"/>
+
+    <!-- Orbiting Node -->
+    <g class="orbit-dot">
+      <circle cx="730" cy="50" r="6.5" fill="#FFFFFF" fill-opacity="0.16"/>
+      <circle cx="730" cy="50" r="2.6" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Breathing Center Core -->
+    <polygon class="gyro-core" points="730,112 736,118 730,124 724,118" fill="#FFFFFF"/>
+
+    <text x="730" y="206" class="mono" font-size="9" fill="#4A4A4A" letter-spacing="2.4" text-anchor="middle">SIGNAL · 01</text>
+  </g>
+
+  <!-- Bottom Minimalist Telemetry Waveform -->
+  <g>
+    <path
+      d="M 46 232 L 170 232 L 182 224 L 194 238 L 208 214 L 222 242 L 234 232 L 385 232 L 396 226 L 406 236 L 418 220 L 430 239 L 442 232 L 620 232 L 632 227 L 642 235 L 654 218 L 666 241 L 678 232 L 854 232"
+      fill="none"
+      stroke="#1C1C1C"
+      stroke-width="1.25"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+    />
+    <path
+      class="wave-active"
+      d="M 46 232 L 170 232 L 182 224 L 194 238 L 208 214 L 222 242 L 234 232 L 385 232 L 396 226 L 406 236 L 418 220 L 430 239 L 442 232 L 620 232 L 632 227 L 642 235 L 654 218 L 666 241 L 678 232 L 854 232"
+      fill="none"
+      stroke="url(#wavePulseGrad)"
+      stroke-width="1.5"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+    />
+  </g>
+</svg>
